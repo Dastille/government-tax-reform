@@ -148,7 +148,7 @@ pub const PROPERTY_TAX_PER_CAPITA_2024: f64 = 2_242.0;
 pub const POPULATION_2024: f64 = 41_288_599.0;
 
 // ---------------------------------------------------------------------------
-// Ashlynn's design parameters (ab193f4). These are policy choices, not data.
+// The author's design parameters (ab193f4). These are policy choices, not data.
 // ---------------------------------------------------------------------------
 /// VAT rate at launch, per cent.
 pub const START_RATE: f64 = 20.0;

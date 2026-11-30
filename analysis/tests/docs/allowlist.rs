@@ -92,7 +92,7 @@ pub const ALLOWLIST: &[Entry] = &[
     e("tax-whitepaper.md", "- **Breadth of VAT.** {{", "2024", "OECD CTT 2024: VAT countries as of 1 July 2024 [R4]"),
     e("tax-whitepaper.md", "Five steps: question eac", "2026", "dates of the original design (January 2026), bot edits (August 2026) and audits (October 2026): git history"),
     e("tax-whitepaper.md", "Five steps: question eac", "five", "dates from the git history (January, August and October 2026); the five steps are named in the sentence"),
-    e("tax-whitepaper.md", "| Thesis: kept income is", "2026-10-18", "date of the steering message: \"grows | Ashlynn (ab193f4; steering 2026-10-18) | How large is the effect?\""),
+    e("tax-whitepaper.md", "| Thesis: kept income is", "2026-10-18", "date of the steering message: \"grows | Author (ab193f4; steering 2026-10-18) | How large is the effect?\""),
     e("tax-whitepaper.md", "| \"Over 170 countries\"; ", "170", "quote from the original paper (ab193f4): \"| \"Over 170 countries\"; \"Singapore: minimal\""),
     e("tax-whitepaper.md", "| \"Illustrative, not a C", "20", "quote of the bot formula (d7a99d9): \"\"Illustrative, not a CGE run\" table; `20 − 1.2(year − 1)` | Bot (d7a99d9)\""),
     e("tax-whitepaper.md", "| \"Illustrative, not a C", "1.2", "quote of the bot formula (d7a99d9): \"\"Illustrative, not a CGE run\" table; `20 − 1.2(year − 1)` | Bot (d7a99d9)\""),
