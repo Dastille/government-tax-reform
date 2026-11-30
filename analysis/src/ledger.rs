@@ -16,7 +16,7 @@ pub enum Status {
     Source,
     /// Arithmetic on sourced inputs; each input is checked against an excerpt.
     Derived,
-    /// A policy choice in Ashlynn's design (ab193f4), not data.
+    /// A policy choice in the author's design (ab193f4), not data.
     Design,
     /// A scenario parameter chosen for illustration, not data.
     Scenario,
@@ -234,7 +234,7 @@ pub const INPUTS: &[Claim] = &[
     c(
         "VAT {{start_rate}}% → {{end_rate}}% over {{path_years}} years; LVT {{lvt_rate_lo}}–{{lvt_rate_hi}}% raising ${{lvt_claim_lo}}–{{lvt_claim_hi}}B; dividend for the bottom {{dividend_lo}}–{{dividend_hi}}%; {{invest_lo}}–{{invest_hi}}% of incremental revenue to infrastructure",
         Design,
-        "Ashlynn's original design (ab193f4)",
+        "The author's original design (ab193f4)",
         &[
             "START_RATE",
             "END_RATE",

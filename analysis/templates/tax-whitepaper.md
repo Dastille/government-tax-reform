@@ -256,22 +256,22 @@ The fiscal board's certification rule keeps the original goal (abolition, then {
 
 ## 9. Vision vs feasible: requirements questioned
 
-Five steps: question each requirement and name who set it; delete what adds nothing; simplify; make the model fast to rerun; automate the checks last. "Ashlynn (ab193f4)" is the original design (January 2026); "Bot" rows are automated edits from August 2026; "Audit" is the October 2026 audits.
+Five steps: question each requirement and name who set it; delete what adds nothing; simplify; make the model fast to rerun; automate the checks last. "Author (ab193f4)" is the original design (January 2026); "Bot" rows are automated edits from August 2026; "Audit" is the October 2026 audits.
 
 | Requirement | From | Question asked | Decision |
 |---|---|---|---|
-| Abolish PIT, CIT, payroll, capital gains and property tax | Ashlynn (ab193f4) | Does a {{start_rate}}% VAT pay for it? | **Kept as the goal, made conditional.** k = {{k_a}} of income tax remains at launch; full abolition needs a base about {{g_hi_a}}× {{g_hi_a_dir}} |
-| Abolish recurrent property tax | Ashlynn (ab193f4) | The OECD ranks it least harmful [R7]: why abolish? | **Kept, reason stated** (§5.4): the LVT keeps the land part. Property tax stays until the LVT replaces about ${{property_b}}B |
-| VAT {{start_rate}}% → {{end_rate}}% over {{path_years}} years | Ashlynn (ab193f4) | Is the path consistent, and is {{end_rate}}% reachable? | **Kept.** Formula fixed; steps need certification; {{end_rate}}% needs about {{g_lo_a}}× the base |
-| Thesis: kept income is spent, so VAT revenue grows | Ashlynn (ab193f4; steering 2026-10-18) | How large is the effect? | **Central and modelled.** It adds about ${{dyn_gain_lo}}–{{dyn_gain_hi}}B at {{start_rate}}% (A); the MPC needed to close the gap alone is {{mpc_be_a}} |
-| LVT, ${{lvt_claim_lo}}–{{lvt_claim_hi}}B | Ashlynn (ab193f4) | How much land does that need? | **Kept; amount flagged.** It needs ${{land_needed_lo}}–{{land_needed_hi}}T of taxable land; scenario ${{lvt_scenario}}–{{lvt_all_land}}B |
-| Dividend fully offsets the bottom {{dividend_lo}}–{{dividend_hi}}% | Ashlynn (ab193f4) | What does it cost? | **Kept.** Floor ${{credit_hi}}B at {{start_rate}}%; full cost **unverified** |
-| Fiscal board; referendum and supermajority | Ashlynn (ab193f4) | Does it conflict with a conditional path? | **Kept.** Certification is the mechanism that makes the path conditional |
-| {{invest_lo}}–{{invest_hi}}% of incremental revenue to infrastructure | Ashlynn (ab193f4) | Is there incremental revenue early on? | **Kept, re-timed.** It applies once revenue exceeds need |
-| "Neutral within a decade" | Ashlynn (ab193f4) | Does the arithmetic support it? | **Deleted as a claim.** Replaced by the certification rule |
-| Velocity, investment multipliers, base elasticity | Ashlynn (ab193f4) | Is there a source? | **Deleted.** None found; replaced by the MPC sweep and Finance Canada multipliers ({{mult_cit}}–{{mult_pit}}) |
-| Growth +{{growth_lo}}–{{growth_hi}} pp a year | Ashlynn (ab193f4) | Is there a source? | **What-if only, unverified.** It gives {{growth_f_lo}}–{{growth_f_hi}}× over {{path_years}} years |
-| "Over 170 countries"; "Singapore: minimal income tax" | Ashlynn (ab193f4) | Still true? | **Corrected** to {{vat_countries}} [R4]; Singapore's top PIT rate is {{sg_pit_top}}% [R16] |
+| Abolish PIT, CIT, payroll, capital gains and property tax | Author (ab193f4) | Does a {{start_rate}}% VAT pay for it? | **Kept as the goal, made conditional.** k = {{k_a}} of income tax remains at launch; full abolition needs a base about {{g_hi_a}}× {{g_hi_a_dir}} |
+| Abolish recurrent property tax | Author (ab193f4) | The OECD ranks it least harmful [R7]: why abolish? | **Kept, reason stated** (§5.4): the LVT keeps the land part. Property tax stays until the LVT replaces about ${{property_b}}B |
+| VAT {{start_rate}}% → {{end_rate}}% over {{path_years}} years | Author (ab193f4) | Is the path consistent, and is {{end_rate}}% reachable? | **Kept.** Formula fixed; steps need certification; {{end_rate}}% needs about {{g_lo_a}}× the base |
+| Thesis: kept income is spent, so VAT revenue grows | Author (ab193f4; steering 2026-10-18) | How large is the effect? | **Central and modelled.** It adds about ${{dyn_gain_lo}}–{{dyn_gain_hi}}B at {{start_rate}}% (A); the MPC needed to close the gap alone is {{mpc_be_a}} |
+| LVT, ${{lvt_claim_lo}}–{{lvt_claim_hi}}B | Author (ab193f4) | How much land does that need? | **Kept; amount flagged.** It needs ${{land_needed_lo}}–{{land_needed_hi}}T of taxable land; scenario ${{lvt_scenario}}–{{lvt_all_land}}B |
+| Dividend fully offsets the bottom {{dividend_lo}}–{{dividend_hi}}% | Author (ab193f4) | What does it cost? | **Kept.** Floor ${{credit_hi}}B at {{start_rate}}%; full cost **unverified** |
+| Fiscal board; referendum and supermajority | Author (ab193f4) | Does it conflict with a conditional path? | **Kept.** Certification is the mechanism that makes the path conditional |
+| {{invest_lo}}–{{invest_hi}}% of incremental revenue to infrastructure | Author (ab193f4) | Is there incremental revenue early on? | **Kept, re-timed.** It applies once revenue exceeds need |
+| "Neutral within a decade" | Author (ab193f4) | Does the arithmetic support it? | **Deleted as a claim.** Replaced by the certification rule |
+| Velocity, investment multipliers, base elasticity | Author (ab193f4) | Is there a source? | **Deleted.** None found; replaced by the MPC sweep and Finance Canada multipliers ({{mult_cit}}–{{mult_pit}}) |
+| Growth +{{growth_lo}}–{{growth_hi}} pp a year | Author (ab193f4) | Is there a source? | **What-if only, unverified.** It gives {{growth_f_lo}}–{{growth_f_hi}}× over {{path_years}} years |
+| "Over 170 countries"; "Singapore: minimal income tax" | Author (ab193f4) | Still true? | **Corrected** to {{vat_countries}} [R4]; Singapore's top PIT rate is {{sg_pit_top}}% [R16] |
 | "Primary jurisdiction: Canada" | Bot (d7a99d9) | Is that the original scope? | **Replaced.** Scope is mid-sized advanced economies; Canada is the worked example |
 | "Illustrative, not a CGE run" table; `20 − 1.2(year − 1)` | Bot (d7a99d9) | Do the numbers come from anything? | **Deleted.** Replaced by model output |
 | "Dividend before the VAT bite" | Bot (d7a99d9) | Is it needed? | **Kept.** The distributional evidence supports paying it at launch (§6) |

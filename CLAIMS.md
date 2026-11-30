@@ -97,7 +97,7 @@ Generated from `analysis/src/ledger.rs`. Excerpt files are in `analysis/tests/so
 | Land-only value ~$6.4T | **UNVERIFIED** | Secondary source citing StatCan Table 36-10-0580-01; the table was not downloaded |
 | Taxable share of land after exemptions 50% | Scenario parameter, not data | Chosen to illustrate the design's exemptions |
 | Growth addition +1.5–2.5 pp a year | **UNVERIFIED** | From the original paper; no source found; what-if only |
-| VAT 20% → 8% over 10 years; LVT 0.5–1% raising $50–100B; dividend for the bottom 40–50%; 60–70% of incremental revenue to infrastructure | Design choice (ab193f4), not data | Ashlynn's original design (ab193f4) |
+| VAT 20% → 8% over 10 years; LVT 0.5–1% raising $50–100B; dividend for the bottom 40–50%; 60–70% of incremental revenue to infrastructure | Design choice (ab193f4), not data | The author's original design (ab193f4) |
 
 ## Source caveats
 

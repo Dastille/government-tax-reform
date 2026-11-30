@@ -1159,7 +1159,7 @@ pub const PLACEMENTS: &[(&str, &str, &str, &str)] = &[
     (
         "tax-whitepaper.md",
         "start_rate",
-        " Ashlynn (ab193f4) | Does a ",
+        "| Author (ab193f4) | Does a ",
         "% VAT pay for it",
     ),
     (
@@ -1202,7 +1202,7 @@ pub const PLACEMENTS: &[(&str, &str, &str, &str)] = &[
         "tax-whitepaper.md",
         "path_years",
         "ate}}% → {{end_rate}}% over ",
-        " years | Ashlynn",
+        " years | Author ",
     ),
     (
         "tax-whitepaper.md",
@@ -1256,7 +1256,7 @@ pub const PLACEMENTS: &[(&str, &str, &str, &str)] = &[
         "tax-whitepaper.md",
         "lvt_claim_hi",
         "| LVT, ${{lvt_claim_lo}}–",
-        "B | Ashlynn (ab1",
+        "B | Author (ab19",
     ),
     (
         "tax-whitepaper.md",
@@ -1292,7 +1292,7 @@ pub const PLACEMENTS: &[(&str, &str, &str, &str)] = &[
         "tax-whitepaper.md",
         "dividend_hi",
         " the bottom {{dividend_lo}}–",
-        "% | Ashlynn (ab1",
+        "% | Author (ab19",
     ),
     (
         "tax-whitepaper.md",
@@ -1335,7 +1335,7 @@ pub const PLACEMENTS: &[(&str, &str, &str, &str)] = &[
         "tax-whitepaper.md",
         "growth_hi",
         "| Growth +{{growth_lo}}–",
-        " pp a year | Ash",
+        " pp a year | Aut",
     ),
     (
         "tax-whitepaper.md",

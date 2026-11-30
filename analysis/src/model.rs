@@ -150,7 +150,7 @@ impl Scenario {
         }
     }
 
-    /// Ashlynn's mechanism with central, sourced values: MPC = 1 - saving rate (Q2 2025),
+    /// The author's mechanism with central, sourced values: MPC = 1 - saving rate (Q2 2025),
     /// taxable share calibrated to today's GST base, no multiplier, no growth.
     #[must_use]
     pub fn dynamic(incidence: Incidence) -> Self {
@@ -262,7 +262,7 @@ pub fn annualised(f: f64, years: u32) -> f64 {
 
 // --------------------------------------------------------------------------- rate path
 
-/// Ashlynn's path, made internally consistent: 20% at launch (t = 0), falling
+/// The author's path, made internally consistent: 20% at launch (t = 0), falling
 /// 1.2 points a year to 8% at t = 10.
 #[must_use]
 pub fn path_rate(t: u32) -> f64 {
